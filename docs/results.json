@@ -1,0 +1,470 @@
+{
+ "usual": {
+  "markets": 60,
+  "skipped": 0,
+  "volume_per_minute": 2306,
+  "top_of_book": 100.0,
+  "five_minute_move": 21.5,
+  "trades": 9.7,
+  "by_size": [
+   {
+    "size": 10,
+    "share_of_volume": 0.00103,
+    "left_open": 0,
+    "direction_right": 0.971,
+    "chart_error": 3.4,
+    "live": 13.1,
+    "live_range": [
+     11.8345,
+     14.4125
+    ],
+    "book": 13.49,
+    "book_range": [
+     12.2498,
+     14.7767
+    ],
+    "chart": 13.59,
+    "chart_range": [
+     12.3217,
+     14.8717
+    ],
+    "book_gap": 0.0289,
+    "book_gap_range": [
+     -0.0019,
+     0.0624
+    ],
+    "chart_gap": 0.0363,
+    "chart_gap_range": [
+     0.0045,
+     0.071
+    ]
+   },
+   {
+    "size": 30,
+    "share_of_volume": 0.0031,
+    "left_open": 0,
+    "direction_right": 0.961,
+    "chart_error": 4.9,
+    "live": 39.71,
+    "live_range": [
+     35.2845,
+     44.2872
+    ],
+    "book": 40.06,
+    "book_range": [
+     36.3542,
+     43.9663
+    ],
+    "chart": 40.77,
+    "chart_range": [
+     36.965,
+     44.615
+    ],
+    "book_gap": 0.0087,
+    "book_gap_range": [
+     -0.0489,
+     0.0722
+    ],
+    "chart_gap": 0.0262,
+    "chart_gap_range": [
+     -0.0363,
+     0.0955
+    ]
+   },
+   {
+    "size": 100,
+    "share_of_volume": 0.01032,
+    "left_open": 0,
+    "direction_right": 0.955,
+    "chart_error": 5.5,
+    "live": 123.76,
+    "live_range": [
+     111.1117,
+     136.9115
+    ],
+    "book": 127.07,
+    "book_range": [
+     115.0047,
+     139.6378
+    ],
+    "chart": 135.92,
+    "chart_range": [
+     123.2167,
+     148.7167
+    ],
+    "book_gap": 0.0261,
+    "book_gap_range": [
+     -0.0256,
+     0.0778
+    ],
+    "chart_gap": 0.0895,
+    "chart_gap_range": [
+     0.0367,
+     0.1451
+    ]
+   },
+   {
+    "size": 200,
+    "share_of_volume": 0.02064,
+    "left_open": 0,
+    "direction_right": 0.957,
+    "chart_error": 5.2,
+    "live": 237.93,
+    "live_range": [
+     213.8707,
+     262.471
+    ],
+    "book": 236.07,
+    "book_range": [
+     212.8915,
+     259.9958
+    ],
+    "chart": 271.83,
+    "chart_range": [
+     246.4333,
+     297.4333
+    ],
+    "book_gap": -0.0079,
+    "book_gap_range": [
+     -0.0549,
+     0.0385
+    ],
+    "chart_gap": 0.1247,
+    "chart_gap_range": [
+     0.0791,
+     0.1709
+    ]
+   },
+   {
+    "size": 400,
+    "share_of_volume": 0.04127,
+    "left_open": 0,
+    "direction_right": 0.949,
+    "chart_error": 5.6,
+    "live": 423.68,
+    "live_range": [
+     375.7928,
+     472.6743
+    ],
+    "book": 402.09,
+    "book_range": [
+     355.7975,
+     448.2482
+    ],
+    "chart": 543.67,
+    "chart_range": [
+     492.8667,
+     594.8667
+    ],
+    "book_gap": -0.0537,
+    "book_gap_range": [
+     -0.113,
+     -0.0039
+    ],
+    "chart_gap": 0.2207,
+    "chart_gap_range": [
+     0.1757,
+     0.2678
+    ]
+   },
+   {
+    "size": 800,
+    "share_of_volume": 0.08245,
+    "left_open": 0,
+    "direction_right": 0.921,
+    "chart_error": 6.4,
+    "live": 517.68,
+    "live_range": [
+     413.5268,
+     616.5577
+    ],
+    "book": 500.85,
+    "book_range": [
+     404.5852,
+     596.5375
+    ],
+    "chart": 1087.33,
+    "chart_range": [
+     985.7333,
+     1189.7333
+    ],
+    "book_gap": -0.0336,
+    "book_gap_range": [
+     -0.1487,
+     0.0753
+    ],
+    "chart_gap": 0.5239,
+    "chart_gap_range": [
+     0.4496,
+     0.604
+    ]
+   }
+  ],
+  "split": {
+   "book": {
+    "size": null,
+    "reached_in": 0.0132,
+    "range": [
+     null,
+     null
+    ]
+   },
+   "chart": {
+    "size": 123.03937078679215,
+    "reached_in": 1.0,
+    "range": [
+     34.6332,
+     227.5964
+    ]
+   }
+  }
+ },
+ "followers": {
+  "markets": 30,
+  "skipped": 0,
+  "volume_per_minute": 2918,
+  "top_of_book": 100.0,
+  "five_minute_move": 36.5,
+  "trades": 8.0,
+  "by_size": [
+   {
+    "size": 100,
+    "share_of_volume": 0.00724,
+    "left_open": 0,
+    "direction_right": 0.934,
+    "chart_error": 18.2,
+    "live": 201.86,
+    "live_range": [
+     168.247,
+     236.254
+    ],
+    "book": 199.5,
+    "book_range": [
+     173.748,
+     227.41
+    ],
+    "chart": 211.33,
+    "chart_range": [
+     187.5,
+     238.0
+    ],
+    "book_gap": -0.0118,
+    "book_gap_range": [
+     -0.0992,
+     0.0688
+    ],
+    "chart_gap": 0.0448,
+    "chart_gap_range": [
+     -0.0463,
+     0.1335
+    ]
+   },
+   {
+    "size": 400,
+    "share_of_volume": 0.0289,
+    "left_open": 0,
+    "direction_right": 0.936,
+    "chart_error": 19.3,
+    "live": 692.57,
+    "live_range": [
+     545.448,
+     844.0833
+    ],
+    "book": 667.6,
+    "book_range": [
+     541.287,
+     795.5577
+    ],
+    "chart": 845.33,
+    "chart_range": [
+     750.0,
+     952.0
+    ],
+    "book_gap": -0.0374,
+    "book_gap_range": [
+     -0.1756,
+     0.0819
+    ],
+    "chart_gap": 0.1807,
+    "chart_gap_range": [
+     0.0509,
+     0.3134
+    ]
+   },
+   {
+    "size": 800,
+    "share_of_volume": 0.05714,
+    "left_open": 0,
+    "direction_right": 0.913,
+    "chart_error": 19.0,
+    "live": 1189.0,
+    "live_range": [
+     838.2853,
+     1536.4513
+    ],
+    "book": 1017.72,
+    "book_range": [
+     707.601,
+     1327.587
+    ],
+    "chart": 1690.67,
+    "chart_range": [
+     1500.0,
+     1904.0
+    ],
+    "book_gap": -0.1683,
+    "book_gap_range": [
+     -0.3584,
+     -0.0032
+    ],
+    "chart_gap": 0.2967,
+    "chart_gap_range": [
+     0.1388,
+     0.4675
+    ]
+   }
+  ],
+  "split": {
+   "book": {
+    "size": null,
+    "reached_in": 0.0136,
+    "range": [
+     null,
+     null
+    ]
+   },
+   "chart": {
+    "size": 175.57356324848027,
+    "reached_in": 0.9964,
+    "range": [
+     100.0,
+     528.4979
+    ]
+   }
+  }
+ },
+ "few_value": {
+  "markets": 30,
+  "skipped": 0,
+  "volume_per_minute": 1586,
+  "top_of_book": 91.75,
+  "five_minute_move": 25.3,
+  "trades": 9.5,
+  "by_size": [
+   {
+    "size": 100,
+    "share_of_volume": 0.01522,
+    "left_open": 0,
+    "direction_right": 0.899,
+    "chart_error": 18.5,
+    "live": 138.24,
+    "live_range": [
+     116.948,
+     159.9043
+    ],
+    "book": 158.79,
+    "book_range": [
+     129.958,
+     189.474
+    ],
+    "chart": 176.87,
+    "chart_range": [
+     150.4667,
+     205.2333
+    ],
+    "book_gap": 0.1294,
+    "book_gap_range": [
+     -0.0235,
+     0.2566
+    ],
+    "chart_gap": 0.2184,
+    "chart_gap_range": [
+     0.1049,
+     0.3252
+    ]
+   },
+   {
+    "size": 400,
+    "share_of_volume": 0.06005,
+    "left_open": 0,
+    "direction_right": 0.856,
+    "chart_error": 17.2,
+    "live": 352.71,
+    "live_range": [
+     215.1983,
+     485.497
+    ],
+    "book": 437.24,
+    "book_range": [
+     307.1793,
+     573.9293
+    ],
+    "chart": 707.47,
+    "chart_range": [
+     601.8667,
+     820.9333
+    ],
+    "book_gap": 0.1933,
+    "book_gap_range": [
+     -0.0232,
+     0.422
+    ],
+    "chart_gap": 0.5014,
+    "chart_gap_range": [
+     0.3548,
+     0.6732
+    ]
+   },
+   {
+    "size": 800,
+    "share_of_volume": 0.11301,
+    "left_open": 0,
+    "direction_right": 0.818,
+    "chart_error": 20.4,
+    "live": 139.77,
+    "live_range": [
+     -171.4743,
+     446.073
+    ],
+    "book": 433.47,
+    "book_range": [
+     133.0923,
+     750.669
+    ],
+    "chart": 1414.93,
+    "chart_range": [
+     1203.7333,
+     1641.8667
+    ],
+    "book_gap": 0.6775,
+    "book_gap_range": [
+     0.2622,
+     2.0108
+    ],
+    "chart_gap": 0.9012,
+    "chart_gap_range": [
+     0.7027,
+     1.1342
+    ]
+   }
+  ],
+  "split": {
+   "book": {
+    "size": 100.0,
+    "reached_in": 0.9982,
+    "range": [
+     100.0,
+     476.6664
+    ]
+   },
+   "chart": {
+    "size": 100.0,
+    "reached_in": 1.0,
+    "range": [
+     100.0,
+     100.0
+    ]
+   }
+  }
+ }
+}
