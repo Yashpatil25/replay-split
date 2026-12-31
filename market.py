@@ -39,12 +39,15 @@ import abides_core.utils  # noqa: E402
 abides_core.utils.str_to_ns = lambda text: int(pd.to_timedelta(text).value)
 
 from abides_core import abides  # noqa: E402
+from abides_core.kernel import Kernel  # noqa: E402
 from abides_markets.agents import AdaptiveMarketMakerAgent, MomentumAgent, NoiseAgent, TradingAgent, ValueAgent  # noqa: E402
 from abides_markets.configs import rmsc04  # noqa: E402
 from abides_markets.messages.query import QuerySpreadResponseMsg  # noqa: E402
 from abides_markets.oracles import SparseMeanRevertingOracle  # noqa: E402
 from abides_markets.orders import Side  # noqa: E402
 from abides_markets.utils import config_add_agents  # noqa: E402
+
+Kernel.write_summary_log = lambda self: None  # otherwise every run leaves a file in ./log
 
 SEC = 1_000_000_000
 STEP = 60 * SEC          # one decision a minute
